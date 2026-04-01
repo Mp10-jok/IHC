@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnerTech - Recuperar Senha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="box">
+        <div class="logo">EnerTech</div>
+        <h2 class="titulo">Recuperar Senha</h2>
+        
+        <p class="subtitle">Digite seu email para receber instruções de recuperação</p>
+
+        <div class="alert info">
+            <i class="fas fa-info-circle"></i>
+            Enviamos um código para seu email
+        </div>
+
+        <form class="form-recuperar">
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Seu email" required>
+                <label for="email">Email cadastrado</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">
+                <i class="fas fa-paper-plane"></i>
+                Enviar Código
+            </button>
+        </form>
+
+        <div class="actions">
+            <a href="login.html" class="link-back">
+                <i class="fas fa-arrow-left"></i> Voltar ao Login
+            </a>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

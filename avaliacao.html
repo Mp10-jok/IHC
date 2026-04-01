@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enertech - Avaliação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <div class="logo">⚡ EnerTech</div>
+        <h2 class="titulo">Avaliar Carregador</h2>
+        
+        <div>
+            📍 Shopping Rio Mar
+        </div>
+        
+        <div>
+            <div class="stars" onclick="avaliar(5)">⭐⭐⭐⭐⭐</div>
+            <div class="stars" onclick="avaliar(4)">⭐⭐⭐⭐</div>
+            <div class="stars" onclick="avaliar(3)">⭐⭐⭐</div>
+            <div class="stars" onclick="avaliar(2)">⭐⭐</div>
+            <div class="stars" onclick="avaliar(1)">⭐</div>
+            <div id="nota">Clique nas estrelas</div>
+        </div>
+        
+        <textarea placeholder="O que achou? (opcional)"></textarea>
+        <button class="btn" onclick="enviarAvaliacao()">💬 Enviar Avaliação</button>
+    </div>
+
+    <script src="script.js"></script>
+
+    
+</body>
+</html>

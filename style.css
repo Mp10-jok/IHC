@@ -1,0 +1,131 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.box {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #289732;
+    margin-bottom: 15px;
+}
+
+.titulo {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #2a1f81;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #238f40;
+}
+
+.btn-primary {
+    background: #2a1f81;
+}
+
+.btn-primary:hover {
+    background: #238f40;
+}
+
+.full-width {
+    width: 100%;
+}
+
+a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.esqueci {
+    display: block;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 4px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.alert.info {
+    background: #d9edf7;
+    color: #31708f;
+}
+
+.actions {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.stars {
+    font-size: 24px;
+    cursor: pointer;
+    margin: 5px 0;
+    transition: transform 0.2s;
+}
+
+.stars:hover {
+    transform: scale(1.1);
+}
+
+.stars.active {
+    color: #f1c40f;
+}
+
+#nota {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
